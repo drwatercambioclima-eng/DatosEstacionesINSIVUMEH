@@ -1,0 +1,16 @@
+# Minimal runtime dependencies for graph_generator_monthly
+#
+# NOTE: The recommended install path is the conda environment (see readme.md).
+# pip install -r requirements.txt works for quick setup but may have Qt DLL
+# issues on Windows without the conda-forge PyQt6 build.
+#
+# Tested versions: Python 3.11, conda-forge channel (see readme.md for
+# exact conda install command).
+
+PyQt6>=6.5
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+bokeh>=3.4
+folium>=0.14
+requests>=2.31
